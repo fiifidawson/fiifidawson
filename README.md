@@ -10,8 +10,8 @@ I [cook](https://photos.app.goo.gl/B8jvdNTFvyL7KBCi8) and [touch grass](https://
 - 🧨**LinkedIn**: [Fiifi Dawson](https://www.linkedin.com/in/edem-dawson/)
 
 ## mini projects[...](https://jax-ml.github.io/scaling-book/)
-- ML drug discovery pipeline - [athena.](https://athena-gilt-ten.vercel.app/)
-- Robotic hand for rehab - [s.a.r.r.a](https://sarra-nine.vercel.app/)
+- ML drug discovery pipeline - [athena.](https://athena.fiifidawson.com/)
+- Robotic hand for rehab - [s.a.r.r.a](https://sarra.fiifidawson.com/)
 
 "I will be a hummingbird"
 
