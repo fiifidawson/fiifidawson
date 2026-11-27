@@ -1,6 +1,6 @@
 ## hey!
 - I'm [Fiifi](https://fiifidawson.com/).
-- Wrapping up [Humani-T](https://chitchat-ui.vercel.app/) for [CHITCHAT](https://www.essentialtech.ch/projects/hac4).
+- Wrapping up Humani-T<a href="https://humani-t.light-laboratory.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/web.svg?color=%234493F8"><img src="https://api.iconify.design/mdi/web.svg?color=%230969DA" alt="Website" height="18" align="absmiddle"></picture></a> <a href="https://github.com/fiifidawson/humani-t"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/4493F8"><img src="https://cdn.simpleicons.org/github/0969DA" alt="GitHub" height="16" align="absmiddle"></picture></a> for [CHITCHAT](https://www.essentialtech.ch/projects/hac4).
 
 I [cook](https://photos.app.goo.gl/B8jvdNTFvyL7KBCi8) and [touch grass](https://photos.app.goo.gl/NYMt7uA5RUSmwqTR6) (sometimes).
 
