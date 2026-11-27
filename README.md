@@ -6,7 +6,7 @@ I [cook](https://photos.app.goo.gl/B8jvdNTFvyL7KBCi8) and [touch grass](https://
 
 ## where to find me...
 - **Website**: [fiifidawson.com](https://fiifidawson.com/)
-- 🐦**Twitter**: [@FiifiDawson_](https://x.com/FiifiDawson_)
+- 🐦**Twitter**: [@fiifidawson_](https://x.com/fiifidawson_)
 - 🧨**LinkedIn**: [Fiifi Dawson](https://www.linkedin.com/in/edem-dawson/)
 
 ## mini projects[...](https://jax-ml.github.io/scaling-book/)
