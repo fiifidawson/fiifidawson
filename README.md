@@ -4,6 +4,8 @@
 
 I [cook](https://photos.app.goo.gl/B8jvdNTFvyL7KBCi8) and [touch grass](https://photos.app.goo.gl/NYMt7uA5RUSmwqTR6) (sometimes).
 
+My unsolicited take on AI - I think it's great, but just don't be a [meat proxy](https://gruhn.me/blog/2026-08-03/).
+
 ## where to find me...
 - **Website**: [fiifidawson.com](https://fiifidawson.com/)
 - 🐦**Twitter**: [@fiifidawson_](https://x.com/fiifidawson_)
